@@ -1,0 +1,34 @@
+<html><body>
+<!--StartFragment-->
+
+<!DOCTYPE html>
+--
+  | <html lang="en">
+  | <head>
+  | <meta charset="UTF-8">
+  | <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  | <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  | <title>Projeto Final - Escola</title>
+  | </head>
+  | <body>
+  | <h1>Projeto Escola</h1>
+  | <strong>Objetivos:</strong>
+  | <em>Aplicar conhecimentos do curso de <strong>Desenvolvedor C#</strong></em>
+  | <p>
+  |  
+  |  
+  | </p>
+  |  
+  |  
+  | <p>
+  |  
+  |  
+  | </p>
+  |  
+  |  
+  | </body>
+  | </html>
+
+<!--EndFragment-->
+</body>
+</html>
